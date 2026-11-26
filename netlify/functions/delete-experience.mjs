@@ -1,0 +1,5 @@
+// Deletion endpoint intentionally requires a server-side management token.
+// Set BSS_DELETE_TOKEN in Netlify environment variables before enabling deletion.
+import { getStore } from '@netlify/blobs';
+export default async (req) => {if(req.method!=='DELETE')return new Response('Method not allowed',{status:405});const token=process.env.BSS_DELETE_TOKEN;if(!token)return Response.json({error:'Deletion is not configured.'},{status:503});if(req.headers.get('authorization')!==`Bearer ${token}`)return Response.json({error:'Unauthorized'},{status:401});const id=new URL(req.url).searchParams.get('id')||'';if(!/^[a-zA-Z0-9_-]{12,80}$/.test(id))return Response.json({error:'Invalid id'},{status:400});await getStore('birthday-experiences').delete(id);return Response.json({ok:true})};
+export const config={path:'/.netlify/functions/delete-experience'};

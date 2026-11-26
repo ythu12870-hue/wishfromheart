@@ -1,0 +1,1 @@
+export const themes=[["rose","Rose Romance","#b85d79","#fff0f3"],["lavender","Lavender Dream","#8065ae","#f0eaff"],["midnight","Midnight Elegance","#c6a15b","#171b2b"],["ocean","Ocean Breeze","#348b9a","#e8f7fa"],["golden","Golden Celebration","#a9823d","#f8efd9"]];export function applyTheme(name){document.body.dataset.theme=name}

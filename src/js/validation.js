@@ -1,0 +1,2 @@
+export function cleanText(v,max=500){return String(v??"").replace(/[<>]/g,"").slice(0,max)}export function validImage(file){return ["image/jpeg","image/png","image/webp"].includes(file.type)&&file.size<=8*1024*1024}export function validAudio(file){return ["audio/mpeg","audio/wav","audio/ogg","audio/mp3","audio/x-wav"].includes(file.type)&&file.size<=15*1024*1024}
+export function validVideo(file){return ['video/mp4','video/webm','video/ogg'].includes(file.type)&&file.size<=50*1024*1024}

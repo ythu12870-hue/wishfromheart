@@ -1,0 +1,1 @@
+import {experienceHTML} from './experience-engine.js';export function downloadHTML(state){const html=experienceHTML(state);const blob=new Blob([html],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='foryou.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}

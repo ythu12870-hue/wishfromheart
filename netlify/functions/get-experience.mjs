@@ -1,0 +1,3 @@
+import { getStore } from '@netlify/blobs';
+export default async (req) => {if(req.method!=='GET')return new Response('Method not allowed',{status:405});const id=new URL(req.url).searchParams.get('id')||'';if(!/^[a-zA-Z0-9_-]{12,80}$/.test(id))return Response.json({error:'Invalid id'},{status:400});const raw=await getStore('birthday-experiences').get(id);if(!raw)return Response.json({error:'Not found'},{status:404});try{return Response.json(JSON.parse(raw))}catch{return Response.json({error:'Stored experience is invalid'},{status:500})}};
+export const config={path:'/.netlify/functions/get-experience'};

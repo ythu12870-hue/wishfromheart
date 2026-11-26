@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="my">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff7f8"><meta name="description" content="Create a beautiful, personal birthday surprise website.">
+<title>Birthday Surprise Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="src/css/main.css"><link rel="stylesheet" href="src/css/themes.css"><link rel="stylesheet" href="src/css/animations.css"><link rel="stylesheet" href="src/css/responsive.css">
+</head>
+<body data-theme="rose">
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">✦</span> Birthday <b>Studio</b></a><nav><a href="#features">လုပ်ဆောင်ချက်များ</a><a href="#how">အသုံးပြုပုံ</a></nav><button id="modeToggle" class="icon-btn" aria-label="အလင်းအမှောင် ပြောင်းရန်">☾</button></header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><span class="eyebrow">ကိုယ်တိုင်ဖန်တီးတဲ့ အမှတ်တရလက်ဆောင်</span><h1>မွေးနေ့လေးကို <em>မမေ့နိုင်တဲ့ အမှတ်တရ</em> ဖြစ်စေပါ။</h1>
+  <p>ဓာတ်ပုံနဲ့ သီချင်း သို့မဟုတ် ကိုယ်ပိုင် Video၊ ရင်ထဲကစာသားတွေနဲ့ လှပတဲ့ Animation တွေကို ပေါင်းစပ်ပြီး ကိုယ်ပိုင်မွေးနေ့လက်ဆောင် Website လေး ဖန်တီးလိုက်ပါ။ Coding သိစရာမလိုပါဘူး။</p>
+  <div class="hero-actions"><a class="btn primary" href="#studio">လက်ဆောင်ဖန်တီးမယ် <span>↗</span></a><button class="btn secondary" id="exampleBtn">နမူနာကြည့်မယ်</button></div>
+  <div class="trust-line"><span>✧ ကိုယ်ပိုင်ဓာတ်ပုံ / Video</span><span>♫ ကိုယ်ပိုင်သီချင်း</span><span>♡ စိတ်ရင်းနဲ့ဖန်တီးထားသည်</span></div></div>
+  <div class="hero-art" aria-label="မွေးနေ့ကိတ်ပုံရိပ်"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="cake"><div class="candle">✦</div><div class="cake-top"></div><div class="cake-mid"></div><div class="cake-base"></div></div><span class="float flower">✿</span><span class="float star">✧</span><span class="float heart">♡</span><div class="art-note">မင်းအတွက်<br><b>အထူးနေ့လေး</b></div></div>
+</section>
+<section class="feature-strip" id="features"><div><b>01</b><span>ကိုယ်ပိုင်စိတ်ကြိုက်ပြင်ဆင်ပါ</span></div><div><b>02</b><span>ဖန်တီးရင်း ကြိုကြည့်ပါ</span></div><div><b>03</b><span>မျှဝေပါ၊ Download လုပ်ပါ</span></div></section>
+<section class="studio-section" id="studio"><div class="section-heading"><span class="eyebrow">ဖန်တီးမှု Studio</span><h2>ကိုယ့်အမှတ်တရ၊ ကိုယ့်ဇာတ်လမ်း။</h2><p>အဆင့်တစ်ခုချင်းစီ ဖြည့်သွားရုံပါပဲ။ ပြင်ဆင်လိုက်တိုင်း Preview မှာ ပြောင်းလဲပြပေးပါမယ်။</p></div>
+<div class="studio-grid">
+<aside class="wizard-panel"><div class="wizard-head"><span>လက်ဆောင်ဖန်တီးရန်</span><span id="stepCount">1 / 8</span></div><div class="progress"><i id="progressBar"></i></div>
+<div class="steps-nav" id="stepsNav">
+<button class="step active" data-step="0"><i>1</i> ကိုယ်ရေးအချက်အလက်</button><button class="step" data-step="1"><i>2</i> ခေါ်ဝေါ်ပုံ</button><button class="step" data-step="2"><i>3</i> တေးဂီတ</button><button class="step" data-step="3"><i>4</i> ဓာတ်ပုံအမှတ်တရ</button><button class="step" data-step="4"><i>5</i> စာတိုများ</button><button class="step" data-step="5"><i>6</i> အရောင် Theme</button><button class="step" data-step="6"><i>7</i> Animation</button><button class="step" data-step="7"><i>8</i> Download / Share</button></div>
+<div class="wizard-content" id="wizardContent"></div><div class="wizard-footer"><button class="btn secondary small" id="prevStep">နောက်သို့</button><button class="btn primary small" id="nextStep">ဆက်သွားမယ် <span>→</span></button></div></aside>
+<section class="preview-panel"><div class="preview-toolbar"><div><span class="live-dot"></span><b>အချိန်နှင့်တပြေးညီ Preview</b><small>ပြင်ဆင်လိုက်တိုင်း ပြောင်းလဲမယ်</small></div><div class="device-switch"><button class="selected" data-device="desktop">ကွန်ပျူတာ</button><button data-device="tablet">Tablet</button><button data-device="mobile">ဖုန်း</button></div></div><div class="preview-stage"><div id="previewFrame" class="preview-frame"><div id="birthdayPreview" class="birthday-preview">
+<div class="preview-decor">✦　✿　✧</div><span class="preview-kicker">အထူးလက်ဆောင်လေး</span><h2 id="pvName">မွေးနေ့ရှင်လေး</h2><p id="pvTitle">ဒီနေ့က မင်းအတွက် အထူးနေ့လေးပါ။</p><div class="preview-cake">🎂</div><button class="btn primary" id="previewStart">လက်ဆောင်လေး ဖွင့်ကြည့်မယ်</button><p class="preview-foot">စိတ်ရင်းနဲ့ ဖန်တီးထားသည် ♡</p></div></div></div><div class="preview-caption">ဒီနေရာမှာ နမူနာကြည့်နိုင်ပါတယ်။ HTML Download လုပ်ပြီးရင် Birthday Story အပြည့်အစုံကို ကြည့်နိုင်ပါမယ်။</div></section>
+</div></section>
+<section class="how-section" id="how"><div class="section-heading"><span class="eyebrow">ရိုးရှင်းလွယ်ကူစွာ</span><h2>စိတ်ကူးလေးကနေ မမေ့နိုင်တဲ့လက်ဆောင်ဆီ။</h2></div><div class="how-grid"><article><b>01</b><h3>ကိုယ်ပိုင်အမှတ်တရဖန်တီးပါ</h3><p>အမည်၊ ဓာတ်ပုံ၊ သီချင်းနဲ့ ကိုယ်ပြောချင်တဲ့ စာသားလေးတွေ ထည့်ပါ။</p></article><article><b>02</b><h3>လှပအောင်ပြင်ဆင်ပါ</h3><p>Theme နဲ့ Animation တွေရွေးပြီး ကိုယ်လိုချင်တဲ့ပုံစံ ဖန်တီးပါ။</p></article><article><b>03</b><h3>လက်ဆောင်ပေးလိုက်ပါ</h3><p>HTML ဖိုင် Download လုပ်ပါ၊ ဒါမှမဟုတ် Link နဲ့ QR Code ထုတ်ပြီး မျှဝေပါ။</p></article></div></section>
+</main><footer><a class="brand" href="#"><span class="brand-mark">✦</span> Birthday <b>Studio</b></a><span>ကိုယ်တိုင်ဖန်တီးထားတဲ့ အမှတ်တရလက်ဆောင်လေး။</span></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script type="module" src="src/js/app.js"></script></body></html>
